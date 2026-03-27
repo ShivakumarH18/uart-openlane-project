@@ -1,0 +1,301 @@
+(DELAYFILE
+ (SDFVERSION "3.0")
+ (DESIGN "uart")
+ (DATE "Tue Mar 24 13:13:41 2026")
+ (VENDOR "Parallax")
+ (PROGRAM "STA")
+ (VERSION "2.4.0")
+ (DIVIDER .)
+ (VOLTAGE 1.800::1.800)
+ (PROCESS "1.000::1.000")
+ (TEMPERATURE 25.000::25.000)
+ (TIMESCALE 1ns)
+ (CELL
+  (CELLTYPE "uart")
+  (INSTANCE)
+  (DELAY
+   (ABSOLUTE
+    (INTERCONNECT clk _18_.CLK (0.056:0.056:0.056) (0.025:0.025:0.025))
+    (INTERCONNECT clk _19_.CLK (0.056:0.056:0.056) (0.025:0.025:0.025))
+    (INTERCONNECT clk _20_.CLK (0.056:0.056:0.056) (0.025:0.025:0.025))
+    (INTERCONNECT clk _21_.CLK (0.056:0.056:0.056) (0.025:0.025:0.025))
+    (INTERCONNECT clk _22_.CLK (0.056:0.056:0.056) (0.025:0.025:0.025))
+    (INTERCONNECT clk _23_.CLK (0.056:0.056:0.056) (0.025:0.025:0.025))
+    (INTERCONNECT clk _24_.CLK (0.056:0.056:0.056) (0.025:0.025:0.025))
+    (INTERCONNECT clk _25_.CLK (0.056:0.056:0.056) (0.025:0.025:0.025))
+    (INTERCONNECT clk _26_.CLK (0.056:0.056:0.056) (0.025:0.025:0.025))
+    (INTERCONNECT rst _09_.A (0.133:0.133:0.133) (0.061:0.061:0.061))
+    (INTERCONNECT rst _10_.A (0.133:0.133:0.133) (0.061:0.061:0.061))
+    (INTERCONNECT rst _11_.A (0.133:0.133:0.133) (0.061:0.061:0.061))
+    (INTERCONNECT rst _12_.A (0.133:0.133:0.133) (0.061:0.061:0.061))
+    (INTERCONNECT rst _13_.A (0.133:0.133:0.133) (0.061:0.061:0.061))
+    (INTERCONNECT rst _14_.A (0.133:0.133:0.133) (0.061:0.061:0.061))
+    (INTERCONNECT rst _15_.A (0.133:0.133:0.133) (0.061:0.061:0.061))
+    (INTERCONNECT rst _16_.A (0.133:0.133:0.133) (0.061:0.061:0.061))
+    (INTERCONNECT rst _17_.A (0.133:0.133:0.133) (0.061:0.061:0.061))
+    (INTERCONNECT rx _19_.D (0.008:0.008:0.008) (0.003:0.003:0.003))
+    (INTERCONNECT _09_.Y _18_.RESET_B (0.000:0.000:0.000))
+    (INTERCONNECT _10_.Y _19_.RESET_B (0.000:0.000:0.000))
+    (INTERCONNECT _11_.Y _20_.RESET_B (0.000:0.000:0.000))
+    (INTERCONNECT _12_.Y _21_.RESET_B (0.000:0.000:0.000))
+    (INTERCONNECT _13_.Y _22_.RESET_B (0.000:0.000:0.000))
+    (INTERCONNECT _14_.Y _23_.RESET_B (0.000:0.000:0.000))
+    (INTERCONNECT _15_.Y _24_.RESET_B (0.000:0.000:0.000))
+    (INTERCONNECT _16_.Y _25_.RESET_B (0.000:0.000:0.000))
+    (INTERCONNECT _17_.Y _26_.RESET_B (0.000:0.000:0.000))
+    (INTERCONNECT _18_.Q tx (0.000:0.000:0.000))
+    (INTERCONNECT _19_.Q _20_.D (0.000:0.000:0.000))
+    (INTERCONNECT _20_.Q _21_.D (0.000:0.000:0.000))
+    (INTERCONNECT _21_.Q _22_.D (0.000:0.000:0.000))
+    (INTERCONNECT _22_.Q _23_.D (0.000:0.000:0.000))
+    (INTERCONNECT _23_.Q _24_.D (0.000:0.000:0.000))
+    (INTERCONNECT _24_.Q _25_.D (0.000:0.000:0.000))
+    (INTERCONNECT _25_.Q _26_.D (0.000:0.000:0.000))
+    (INTERCONNECT _26_.Q _18_.D (0.000:0.000:0.000))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "sky130_fd_sc_hd__inv_2")
+  (INSTANCE _09_)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH A Y (0.058:0.058:0.058) (0.045:0.045:0.045))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "sky130_fd_sc_hd__inv_2")
+  (INSTANCE _10_)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH A Y (0.058:0.058:0.058) (0.045:0.045:0.045))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "sky130_fd_sc_hd__inv_2")
+  (INSTANCE _11_)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH A Y (0.058:0.058:0.058) (0.045:0.045:0.045))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "sky130_fd_sc_hd__inv_2")
+  (INSTANCE _12_)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH A Y (0.058:0.058:0.058) (0.045:0.045:0.045))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "sky130_fd_sc_hd__inv_2")
+  (INSTANCE _13_)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH A Y (0.058:0.058:0.058) (0.045:0.045:0.045))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "sky130_fd_sc_hd__inv_2")
+  (INSTANCE _14_)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH A Y (0.058:0.058:0.058) (0.045:0.045:0.045))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "sky130_fd_sc_hd__inv_2")
+  (INSTANCE _15_)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH A Y (0.058:0.058:0.058) (0.045:0.045:0.045))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "sky130_fd_sc_hd__inv_2")
+  (INSTANCE _16_)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH A Y (0.058:0.058:0.058) (0.045:0.045:0.045))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "sky130_fd_sc_hd__inv_2")
+  (INSTANCE _17_)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH A Y (0.058:0.058:0.058) (0.045:0.045:0.045))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "sky130_fd_sc_hd__dfrtp_2")
+  (INSTANCE _18_)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH CLK Q (0.484:0.484:0.484) (0.505:0.505:0.505))
+    (IOPATH RESET_B Q () (0.000:0.000:0.000))
+   )
+  )
+  (TIMINGCHECK
+    (REMOVAL (posedge RESET_B) (posedge CLK) (0.346:0.346:0.346))
+    (RECOVERY (posedge RESET_B) (posedge CLK) (-0.255:-0.255:-0.255))
+    (HOLD (posedge D) (posedge CLK) (-0.018:-0.018:-0.018))
+    (HOLD (negedge D) (posedge CLK) (-0.015:-0.015:-0.015))
+    (SETUP (posedge D) (posedge CLK) (0.045:0.045:0.045))
+    (SETUP (negedge D) (posedge CLK) (0.087:0.087:0.087))
+  )
+ )
+ (CELL
+  (CELLTYPE "sky130_fd_sc_hd__dfrtp_2")
+  (INSTANCE _19_)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH CLK Q (0.363:0.363:0.363) (0.410:0.410:0.410))
+    (IOPATH RESET_B Q () (0.000:0.000:0.000))
+   )
+  )
+  (TIMINGCHECK
+    (REMOVAL (posedge RESET_B) (posedge CLK) (0.346:0.346:0.346))
+    (RECOVERY (posedge RESET_B) (posedge CLK) (-0.255:-0.255:-0.255))
+    (HOLD (posedge D) (posedge CLK) (-0.015:-0.015:-0.015))
+    (HOLD (negedge D) (posedge CLK) (-0.003:-0.003:-0.003))
+    (SETUP (posedge D) (posedge CLK) (0.041:0.041:0.041))
+    (SETUP (negedge D) (posedge CLK) (0.075:0.075:0.075))
+  )
+ )
+ (CELL
+  (CELLTYPE "sky130_fd_sc_hd__dfrtp_2")
+  (INSTANCE _20_)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH CLK Q (0.363:0.363:0.363) (0.410:0.410:0.410))
+    (IOPATH RESET_B Q () (0.000:0.000:0.000))
+   )
+  )
+  (TIMINGCHECK
+    (REMOVAL (posedge RESET_B) (posedge CLK) (0.346:0.346:0.346))
+    (RECOVERY (posedge RESET_B) (posedge CLK) (-0.255:-0.255:-0.255))
+    (HOLD (posedge D) (posedge CLK) (-0.018:-0.018:-0.018))
+    (HOLD (negedge D) (posedge CLK) (-0.015:-0.015:-0.015))
+    (SETUP (posedge D) (posedge CLK) (0.045:0.045:0.045))
+    (SETUP (negedge D) (posedge CLK) (0.087:0.087:0.087))
+  )
+ )
+ (CELL
+  (CELLTYPE "sky130_fd_sc_hd__dfrtp_2")
+  (INSTANCE _21_)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH CLK Q (0.363:0.363:0.363) (0.410:0.410:0.410))
+    (IOPATH RESET_B Q () (0.000:0.000:0.000))
+   )
+  )
+  (TIMINGCHECK
+    (REMOVAL (posedge RESET_B) (posedge CLK) (0.346:0.346:0.346))
+    (RECOVERY (posedge RESET_B) (posedge CLK) (-0.255:-0.255:-0.255))
+    (HOLD (posedge D) (posedge CLK) (-0.018:-0.018:-0.018))
+    (HOLD (negedge D) (posedge CLK) (-0.015:-0.015:-0.015))
+    (SETUP (posedge D) (posedge CLK) (0.045:0.045:0.045))
+    (SETUP (negedge D) (posedge CLK) (0.087:0.087:0.087))
+  )
+ )
+ (CELL
+  (CELLTYPE "sky130_fd_sc_hd__dfrtp_2")
+  (INSTANCE _22_)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH CLK Q (0.363:0.363:0.363) (0.410:0.410:0.410))
+    (IOPATH RESET_B Q () (0.000:0.000:0.000))
+   )
+  )
+  (TIMINGCHECK
+    (REMOVAL (posedge RESET_B) (posedge CLK) (0.346:0.346:0.346))
+    (RECOVERY (posedge RESET_B) (posedge CLK) (-0.255:-0.255:-0.255))
+    (HOLD (posedge D) (posedge CLK) (-0.018:-0.018:-0.018))
+    (HOLD (negedge D) (posedge CLK) (-0.015:-0.015:-0.015))
+    (SETUP (posedge D) (posedge CLK) (0.045:0.045:0.045))
+    (SETUP (negedge D) (posedge CLK) (0.087:0.087:0.087))
+  )
+ )
+ (CELL
+  (CELLTYPE "sky130_fd_sc_hd__dfrtp_2")
+  (INSTANCE _23_)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH CLK Q (0.363:0.363:0.363) (0.410:0.410:0.410))
+    (IOPATH RESET_B Q () (0.000:0.000:0.000))
+   )
+  )
+  (TIMINGCHECK
+    (REMOVAL (posedge RESET_B) (posedge CLK) (0.346:0.346:0.346))
+    (RECOVERY (posedge RESET_B) (posedge CLK) (-0.255:-0.255:-0.255))
+    (HOLD (posedge D) (posedge CLK) (-0.018:-0.018:-0.018))
+    (HOLD (negedge D) (posedge CLK) (-0.015:-0.015:-0.015))
+    (SETUP (posedge D) (posedge CLK) (0.045:0.045:0.045))
+    (SETUP (negedge D) (posedge CLK) (0.087:0.087:0.087))
+  )
+ )
+ (CELL
+  (CELLTYPE "sky130_fd_sc_hd__dfrtp_2")
+  (INSTANCE _24_)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH CLK Q (0.363:0.363:0.363) (0.410:0.410:0.410))
+    (IOPATH RESET_B Q () (0.000:0.000:0.000))
+   )
+  )
+  (TIMINGCHECK
+    (REMOVAL (posedge RESET_B) (posedge CLK) (0.346:0.346:0.346))
+    (RECOVERY (posedge RESET_B) (posedge CLK) (-0.255:-0.255:-0.255))
+    (HOLD (posedge D) (posedge CLK) (-0.018:-0.018:-0.018))
+    (HOLD (negedge D) (posedge CLK) (-0.015:-0.015:-0.015))
+    (SETUP (posedge D) (posedge CLK) (0.045:0.045:0.045))
+    (SETUP (negedge D) (posedge CLK) (0.087:0.087:0.087))
+  )
+ )
+ (CELL
+  (CELLTYPE "sky130_fd_sc_hd__dfrtp_2")
+  (INSTANCE _25_)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH CLK Q (0.363:0.363:0.363) (0.410:0.410:0.410))
+    (IOPATH RESET_B Q () (0.000:0.000:0.000))
+   )
+  )
+  (TIMINGCHECK
+    (REMOVAL (posedge RESET_B) (posedge CLK) (0.346:0.346:0.346))
+    (RECOVERY (posedge RESET_B) (posedge CLK) (-0.255:-0.255:-0.255))
+    (HOLD (posedge D) (posedge CLK) (-0.018:-0.018:-0.018))
+    (HOLD (negedge D) (posedge CLK) (-0.015:-0.015:-0.015))
+    (SETUP (posedge D) (posedge CLK) (0.045:0.045:0.045))
+    (SETUP (negedge D) (posedge CLK) (0.087:0.087:0.087))
+  )
+ )
+ (CELL
+  (CELLTYPE "sky130_fd_sc_hd__dfrtp_2")
+  (INSTANCE _26_)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH CLK Q (0.363:0.363:0.363) (0.410:0.410:0.410))
+    (IOPATH RESET_B Q () (0.000:0.000:0.000))
+   )
+  )
+  (TIMINGCHECK
+    (REMOVAL (posedge RESET_B) (posedge CLK) (0.346:0.346:0.346))
+    (RECOVERY (posedge RESET_B) (posedge CLK) (-0.255:-0.255:-0.255))
+    (HOLD (posedge D) (posedge CLK) (-0.018:-0.018:-0.018))
+    (HOLD (negedge D) (posedge CLK) (-0.015:-0.015:-0.015))
+    (SETUP (posedge D) (posedge CLK) (0.045:0.045:0.045))
+    (SETUP (negedge D) (posedge CLK) (0.087:0.087:0.087))
+  )
+ )
+)

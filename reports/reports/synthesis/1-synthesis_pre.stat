@@ -1,0 +1,15 @@
+
+47. Printing statistics.
+
+=== uart ===
+
+   Number of wires:                  5
+   Number of wire bits:             12
+   Number of public wires:           5
+   Number of public wire bits:      12
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                  9
+     $_DFF_PP0_                      9
+

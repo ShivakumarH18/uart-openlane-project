@@ -19,10 +19,6 @@ RTL → Synthesis → Floorplan → Placement → CTS → Routing → DRC → LV
 - DRC: Clean
 - LVS: Passed
 
-## 📸 Layout Snapshots
-![Full Chip](images/full_chip.png)
-![Placement](images/placement.png)
-![Routing](images/routing.png)
 
 ## 📁 Project Structure
 - RTL: designs/uart/src/

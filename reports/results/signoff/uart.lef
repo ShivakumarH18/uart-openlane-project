@@ -1,0 +1,134 @@
+VERSION 5.7 ;
+  NOWIREEXTENSIONATPIN ON ;
+  DIVIDERCHAR "/" ;
+  BUSBITCHARS "[]" ;
+MACRO uart
+  CLASS BLOCK ;
+  FOREIGN uart ;
+  ORIGIN 0.000 0.000 ;
+  SIZE 63.025 BY 73.745 ;
+  PIN VGND
+    DIRECTION INOUT ;
+    USE GROUND ;
+    PORT
+      LAYER met4 ;
+        RECT 14.515 10.640 16.115 62.800 ;
+    END
+    PORT
+      LAYER met4 ;
+        RECT 27.510 10.640 29.110 62.800 ;
+    END
+    PORT
+      LAYER met4 ;
+        RECT 40.505 10.640 42.105 62.800 ;
+    END
+    PORT
+      LAYER met4 ;
+        RECT 53.500 10.640 55.100 62.800 ;
+    END
+    PORT
+      LAYER met5 ;
+        RECT 5.280 19.840 57.740 21.440 ;
+    END
+    PORT
+      LAYER met5 ;
+        RECT 5.280 32.760 57.740 34.360 ;
+    END
+    PORT
+      LAYER met5 ;
+        RECT 5.280 45.680 57.740 47.280 ;
+    END
+    PORT
+      LAYER met5 ;
+        RECT 5.280 58.600 57.740 60.200 ;
+    END
+  END VGND
+  PIN VPWR
+    DIRECTION INOUT ;
+    USE POWER ;
+    PORT
+      LAYER met4 ;
+        RECT 11.215 10.640 12.815 62.800 ;
+    END
+    PORT
+      LAYER met4 ;
+        RECT 24.210 10.640 25.810 62.800 ;
+    END
+    PORT
+      LAYER met4 ;
+        RECT 37.205 10.640 38.805 62.800 ;
+    END
+    PORT
+      LAYER met4 ;
+        RECT 50.200 10.640 51.800 62.800 ;
+    END
+    PORT
+      LAYER met5 ;
+        RECT 5.280 16.540 57.740 18.140 ;
+    END
+    PORT
+      LAYER met5 ;
+        RECT 5.280 29.460 57.740 31.060 ;
+    END
+    PORT
+      LAYER met5 ;
+        RECT 5.280 42.380 57.740 43.980 ;
+    END
+    PORT
+      LAYER met5 ;
+        RECT 5.280 55.300 57.740 56.900 ;
+    END
+  END VPWR
+  PIN clk
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    ANTENNAGATEAREA 0.852000 ;
+    PORT
+      LAYER met2 ;
+        RECT 0.090 0.000 0.370 4.000 ;
+    END
+  END clk
+  PIN rst
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    ANTENNAGATEAREA 0.247500 ;
+    PORT
+      LAYER met3 ;
+        RECT 0.000 68.040 4.000 68.640 ;
+    END
+  END rst
+  PIN rx
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    ANTENNAGATEAREA 0.196500 ;
+    PORT
+      LAYER met2 ;
+        RECT 61.270 69.745 61.550 73.745 ;
+    END
+  END rx
+  PIN tx
+    DIRECTION OUTPUT TRISTATE ;
+    USE SIGNAL ;
+    ANTENNADIFFAREA 0.795200 ;
+    PORT
+      LAYER met3 ;
+        RECT 59.025 3.440 63.025 4.040 ;
+    END
+  END tx
+  OBS
+      LAYER li1 ;
+        RECT 5.520 10.795 57.500 62.645 ;
+      LAYER met1 ;
+        RECT 5.520 10.640 61.570 62.800 ;
+      LAYER met2 ;
+        RECT 0.090 69.465 60.990 69.745 ;
+        RECT 0.090 4.280 61.540 69.465 ;
+        RECT 0.650 3.555 61.540 4.280 ;
+      LAYER met3 ;
+        RECT 4.400 67.640 59.025 68.490 ;
+        RECT 0.065 4.440 59.025 67.640 ;
+        RECT 0.065 3.575 58.625 4.440 ;
+  END
+END uart
+END LIBRARY
+

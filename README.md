@@ -1,26 +1,35 @@
-# VoltEdge-Labs-WW1
-Free Source Tool installation guidelines for interns
-## Employee Workflow in a Project
+# UART IP Design (RTL → GDSII)
 
-Employees typically follow a standard workflow when contributing to a project:
+## 📌 Description
+This project implements a UART-like shift register design using Verilog and performs full physical design using OpenLane.
 
-## Clone the Repository
-Employees make a local copy of the project repository using the `git clone` command. This allows them to work offline and test changes locally.
+## 🛠 Tools Used
+- OpenLane
+- Sky130 PDK
+- Yosys
+- OpenROAD
+- Magic
+- Netgen
 
-## Create a Branch
-Instead of working directly on the main codebase, a new branch is created for each feature or bug fix. This isolates changes and prevents breaking the main project.
+## 🔄 Flow
+RTL → Synthesis → Floorplan → Placement → CTS → Routing → DRC → LVS → GDSII
 
-## Make and Commit Changes
-Employees make the required changes, test them locally, and use `git add` and `git commit` to save the changes with descriptive messages.
+## 📊 Results
+- Timing: No setup/hold violations
+- DRC: Clean
+- LVS: Passed
 
-## Push Changes
-The committed changes are pushed to the remote GitHub repository using the `git push` command.
+## 📸 Layout Snapshots
+![Full Chip](images/full_chip.png)
+![Placement](images/placement.png)
+![Routing](images/routing.png)
 
-## Open a Pull Request (PR)
-A pull request is opened to propose merging the feature branch into the main branch. The PR acts as a discussion platform for the proposed changes.
+## 📁 Project Structure
+- RTL: designs/uart/src/
+- Testbench: designs/uart/tb/
+- Reports: reports/
+- Images: images/
+- GDS: reports/results/
 
-## Code Review
-Team members review the pull request, provide feedback, and suggest improvements to ensure code quality.
-
-## Merge
-Once approved and all checks pass, the changes are merged into the main branch and become part of the project.
+## 🚀 Output
+Final GDS file successfully generated.

@@ -1,0 +1,18 @@
+
+61. Printing statistics.
+
+=== uart ===
+
+   Number of wires:                 21
+   Number of wire bits:             21
+   Number of public wires:          12
+   Number of public wire bits:      12
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                 18
+     sky130_fd_sc_hd__dfrtp_2        9
+     sky130_fd_sc_hd__inv_2          9
+
+   Chip area for module '\uart': 270.259200
+
